@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Чат GPT в Телеграм бесплатно на русском без регистрации — Vibe GPT</title>
+<meta name="description" content="Vibe GPT — бесплатный чат GPT в Телеграм на русском. Отвечает на вопросы, понимает голосовые, анализирует файлы и рисует картинки. Работает в России без VPN.">
+<link rel="canonical" href="https://vibegpt-ai.ru/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Vibe GPT — нейросеть-бро в Telegram">
+<meta property="og:description" content="У всех есть друг, который шарит во всём. Теперь он у тебя в Telegram.">
+<meta property="og:url" content="https://vibegpt-ai.ru/">
+<meta property="og:site_name" content="Vibe GPT">
+<meta property="og:image" content="https://vibegpt-ai.ru/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vibe GPT — нейросеть GPT в Телеграм">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Vibe GPT — нейросеть-бро в Telegram">
+<meta name="twitter:description" content="У всех есть друг, который шарит во всём. Теперь он у тебя в Telegram.">
+<meta name="twitter:image" content="https://vibegpt-ai.ru/og-image.jpg">
+<!-- ЗАМЕНИ: код из Яндекс Вебмастера -->
+<meta name="yandex-verification" content="КОД_ИЗ_ВЕБМАСТЕРА">
+<meta name="theme-color" content="#0a0e24">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;900&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SoftwareApplication",
+  "name":"Vibe GPT",
+  "applicationCategory":"CommunicationApplication",
+  "operatingSystem":"Telegram",
+  "description":"Бесплатный чат GPT в Телеграм на русском. Нейросеть понимает голосовые, анализирует файлы и рисует картинки. Работает в России.",
+  "url":"https://t.me/VibeGptAI",
+  "offers":[
+    {"@type":"Offer","name":"Free","price":"0","priceCurrency":"RUB"},
+    {"@type":"Offer","name":"Pro","price":"699","priceCurrency":"RUB"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"Vibe GPT бесплатный?","acceptedAnswer":{"@type":"Answer","text":"Да, общаться с нейросетью можно бесплатно прямо в Telegram. Pro открывает анализ файлов и документов, память, картинки и лимит в 10 раз больше."}},
+    {"@type":"Question","name":"Это подписка? Деньги спишутся сами?","acceptedAnswer":{"@type":"Answer","text":"Нет. Оплата разовая на 30 дней, карта не привязывается и ничего не списывается. Когда срок закончится, Vibe просто напомнит."}},
+    {"@type":"Question","name":"Как работает лимит?","acceptedAnswer":{"@type":"Answer","text":"Никаких «10 сообщений в день». Ты видишь шкалу в процентах. На Free она обновляется каждые 12 часов, в Pro — каждые 5 часов, и сам лимит в 10 раз больше."}},
+    {"@type":"Question","name":"Работает ли GPT в России?","acceptedAnswer":{"@type":"Answer","text":"Да. Для нейросети не нужны ни VPN, ни зарубежная карта: Vibe GPT работает прямо в Телеграм, оплата по СБП или российской картой."}},
+    {"@type":"Question","name":"Можно отправлять голосовые?","acceptedAnswer":{"@type":"Answer","text":"Да. Запиши голосовое, как другу, Vibe расшифрует его и ответит."}},
+    {"@type":"Question","name":"Vibe понимает русский?","acceptedAnswer":{"@type":"Answer","text":"Да, нейросеть отвечает на русском и на языке, на котором ты пишешь."}}
+  ]
+}
+</script>
+<style>
+  :root{
+    --night:#0a0e24;
+    --deep:#141a3a;
+    --line:#2a3266;
+    --cyan:#2fe0ff;
+    --violet:#a855f7;
+    --text:#eef1ff;
+    --muted:#9aa3d1;
+    --me:#3b2a78;
+    --bot:#1e2550;
+    --red:#ff4d6d;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--night);color:var(--text);font:400 17px/1.6 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  :focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:8px}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px;margin:0 auto}
+
+  .top{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+  .logo{display:flex;align-items:center;gap:10px;font:900 20px/1 Unbounded,sans-serif;text-decoration:none;color:var(--text)}
+  .logo img{width:40px;height:40px;border-radius:50%}
+  .logo b{color:var(--cyan)} .logo i{font-style:normal;color:var(--violet)}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:800 17px/1 Manrope,sans-serif;text-decoration:none;color:#06102a;background:var(--cyan);padding:18px 30px;border-radius:999px;transition:transform .15s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn svg{width:22px;height:22px}
+  .btn.sm{font-size:15px;padding:13px 20px}
+  .btn.ghost{background:transparent;color:var(--text);box-shadow:inset 0 0 0 2px var(--line)}
+
+  /* hero */
+  .hero{display:grid;grid-template-columns:1fr auto;gap:56px;align-items:center;padding:40px 0 96px}
+  h1{font:900 clamp(32px,4.4vw,50px)/1.08 Unbounded,sans-serif;letter-spacing:-.02em;margin:0 0 18px}
+  .lead{font-size:19px;color:var(--muted);max-width:34ch;margin:0 0 26px}
+  .perks{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 30px;padding:0;list-style:none}
+  .perks li{font-size:14px;font-weight:700;padding:7px 12px;border-radius:999px;background:var(--deep);border:1px solid var(--line)}
+  .perks li b{color:var(--cyan);font-weight:800}
+
+  /* телефон */
+  .device{text-align:left;position:relative;width:340px;height:690px;border-radius:56px;padding:12px;
+    background:linear-gradient(145deg,#3a3f63,#14172e 40%,#2b2f50 70%,#0e1024);
+    box-shadow:inset 0 0 0 2px #50578a,0 40px 90px -30px rgba(168,85,247,.55),0 0 0 1px #05060f}
+  .device::before,.device::after{content:"";position:absolute;width:4px;border-radius:2px;background:#2b2f50}
+  .device::before{left:-4px;top:150px;height:64px;box-shadow:0 84px 0 #2b2f50}
+  .device::after{right:-4px;top:190px;height:96px}
+  .screen{position:relative;height:100%;border-radius:44px;overflow:hidden;display:flex;flex-direction:column;
+    background:radial-gradient(circle at 20% 30%,rgba(168,85,247,.10),transparent 40%),radial-gradient(circle at 80% 70%,rgba(47,224,255,.08),transparent 45%),#0d1230}
+  .island{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:104px;height:30px;border-radius:20px;background:#000;z-index:3}
+  .sbar{display:flex;justify-content:space-between;align-items:center;padding:15px 28px 0 32px;height:50px;font-weight:700;font-size:15px;position:relative;z-index:2}
+  .sbar .ic{display:flex;gap:6px;align-items:center}
+  .sbar svg{display:block}
+  .tg-head{display:flex;align-items:center;gap:10px;padding:8px 14px 10px;background:rgba(20,26,58,.85);border-bottom:1px solid var(--line)}
+  .tg-head .back{color:var(--cyan);font-size:15px}
+  .tg-head .who{flex:1;text-align:center;line-height:1.25}
+  .tg-head strong{display:block;font-size:15px}
+  .status{font-size:12.5px;color:var(--cyan)}
+  .tg-head img{width:36px;height:36px;border-radius:50%}
+  .msgs{flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;padding:12px 10px;overflow:hidden}
+  .m{max-width:86%;padding:8px 12px;border-radius:18px;font-size:14.5px;line-height:1.42;animation:pop .35s ease-out both;flex:none}
+  .m.me{align-self:flex-end;background:var(--me);border-bottom-right-radius:6px}
+  .m.bot{align-self:flex-start;background:var(--bot);border-bottom-left-radius:6px}
+  .typing{align-self:flex-start;background:var(--bot);border-radius:18px;padding:11px 15px;display:flex;gap:5px;flex:none}
+  .typing i{width:7px;height:7px;border-radius:50%;background:var(--cyan);animation:dot 1s infinite}
+  .typing i:nth-child(2){animation-delay:.15s;background:#7fb6ff}
+  .typing i:nth-child(3){animation-delay:.3s;background:var(--violet)}
+  .time{float:right;font-size:11px;color:#bfb5ec;margin:6px 0 -2px 10px}
+
+  .voice{padding:10px 12px 8px}
+  .vrow{display:flex;align-items:center;gap:10px}
+  .play{flex:none;width:40px;height:40px;border-radius:50%;background:var(--cyan);display:grid;place-items:center}
+  .play svg{width:16px;height:16px;margin-left:3px}
+  .wave{display:flex;align-items:center;gap:2px;height:22px}
+  .wave span{width:2.5px;border-radius:2px;background:#d6cdfa}
+  .wave span.dim{background:#7d6cc2}
+  .vmeta{font-size:12px;color:#c9c0f0;margin-top:2px}
+  .tr{flex:none;width:26px;height:26px;border-radius:8px;background:rgba(255,255,255,.12);display:grid;place-items:center;margin-left:auto}
+  .vtext{margin-top:8px}
+
+  .pic{padding:4px;max-width:72%}
+  .pic img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px}
+  .pic .cap{padding:6px 8px 2px}
+  .gen{width:200px;aspect-ratio:4/5;border-radius:14px;position:relative;overflow:hidden;
+    background:linear-gradient(110deg,#1e2550 30%,#2e2a6e 50%,#1e2550 70%);background-size:250% 100%;animation:shimmer 1.4s linear infinite;display:grid;place-items:center;font-size:13px;color:var(--muted)}
+  @keyframes shimmer{to{background-position:-150% 0}}
+
+  .input{display:flex;align-items:center;gap:8px;padding:8px 10px 6px;background:rgba(20,26,58,.9);border-top:1px solid var(--line)}
+  .field{flex:1;min-width:0;background:#0d1230;border:1px solid var(--line);border-radius:18px;padding:8px 14px;font-size:14px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .field.on{color:var(--text)}
+  .field .caret{display:inline-block;width:1.5px;height:15px;background:var(--cyan);vertical-align:-2px;margin-left:1px;animation:blink .9s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  .rec{color:var(--text)} .rec i{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--red);margin-right:8px;animation:blink 1s steps(1) infinite}
+  .mic{flex:none;width:36px;height:36px;border-radius:50%;background:var(--cyan);display:grid;place-items:center;transition:background .2s,transform .2s}
+  .mic.rec-on{background:var(--red);transform:scale(1.15)}
+  .mic .s{display:none}
+  .mic.send .s{display:block} .mic.send .v{display:none}
+  .home{height:22px;display:grid;place-items:center;background:rgba(20,26,58,.9)}
+  .home i{width:120px;height:5px;border-radius:3px;background:#eef1ff}
+
+  @keyframes dot{0%,60%,100%{opacity:.3;transform:none}30%{opacity:1;transform:translateY(-4px)}}
+  @keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+  /* секции */
+  section{padding:72px 0}
+  h2{font:700 clamp(26px,3.4vw,38px)/1.15 Unbounded,sans-serif;margin:0 0 14px;text-align:center}
+  .sub{color:var(--muted);text-align:center;max-width:52ch;margin:0 auto 40px}
+
+  /* почему Vibe */
+  .why{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .w{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;padding:26px 16px 22px;border-radius:24px;background:var(--deep);border:1px solid var(--line)}
+  .w-ic{width:56px;height:56px;border-radius:18px;display:grid;place-items:center;font-size:28px;margin-bottom:10px;
+    background:linear-gradient(145deg,rgba(47,224,255,.18),rgba(168,85,247,.22));box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+  .w b{font-size:17px;line-height:1.3}
+  .w span:last-child{color:var(--muted);font-size:14.5px;line-height:1.4}
+  /* тарифы */
+  .plans{display:grid;grid-template-columns:1fr 1.08fr;gap:20px;align-items:stretch;max-width:780px;margin:0 auto}
+  .plan{position:relative;display:flex;flex-direction:column;border-radius:28px;padding:28px 24px;background:var(--deep);border:1px solid var(--line)}
+  .plan h3{font:900 22px/1 Unbounded,sans-serif;margin:0 0 6px}
+  .plan .for{color:var(--muted);font-size:15px;margin:0 0 18px;min-height:2.9em}
+  .price{font:900 42px/1 Unbounded,sans-serif;margin:0 0 4px}
+  .price small{font:600 15px Manrope,sans-serif;color:var(--muted);margin-left:4px}
+  .once{font-size:13px;color:var(--muted);margin:0 0 20px}
+  .plan ul{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:11px;flex:1}
+  .plan li{position:relative;padding-left:28px;font-size:15.5px;line-height:1.4}
+  .plan li::before{content:"";position:absolute;left:0;top:1px;width:18px;height:18px;border-radius:50%;
+    background:var(--cyan) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2306102a' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12 5 5 9-10'/%3E%3C/svg%3E") center/11px no-repeat}
+  .plan li.no{color:#5d668f}
+  .plan li.no::before{background:#232a55 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235d668f' stroke-width='4' stroke-linecap='round'%3E%3Cpath d='M7 7l10 10M17 7 7 17'/%3E%3C/svg%3E") center/10px no-repeat}
+  .plan li b{color:var(--text)}
+  .plan .btn{width:100%}
+
+  .plan.hot{border:0;padding:32px 26px;background:
+      linear-gradient(var(--deep),var(--deep)) padding-box,
+      linear-gradient(160deg,var(--cyan),var(--violet)) border-box;
+    border:2px solid transparent;box-shadow:0 30px 80px -30px rgba(168,85,247,.6);transform:translateY(-10px)}
+  .plan.hot::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+    background:radial-gradient(circle at 50% 0,rgba(47,224,255,.14),transparent 60%)}
+  .badge{position:absolute;top:-14px;left:50%;transform:translateX(-50%);white-space:nowrap;font:800 13px/1 Manrope,sans-serif;color:#06102a;background:linear-gradient(90deg,var(--cyan),var(--violet));padding:8px 14px;border-radius:999px;z-index:1}
+  .plan.hot .btn{background:linear-gradient(90deg,var(--cyan),var(--violet));color:#06102a}
+  .day{display:inline-block;font-weight:800;color:var(--cyan);background:rgba(47,224,255,.1);padding:2px 8px;border-radius:999px;margin-right:6px}
+
+  .nosub{display:flex;gap:14px;align-items:center;justify-content:center;max-width:780px;margin:24px auto 0;padding:16px 22px;border-radius:20px;background:var(--deep);border:1px dashed var(--line);color:var(--muted);font-size:15px;text-align:left}
+  .nosub b{color:var(--text)}
+  .nosub svg{flex:none}
+
+  /* запросы */
+  .asks{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+  .asks a{background:var(--me);color:var(--text);text-decoration:none;padding:12px 18px;border-radius:20px 20px 6px 20px;font-size:16px;transition:background .15s}
+  .asks a:hover{background:#4b37a0}
+
+  details{border-bottom:1px solid var(--line)}
+  details:first-of-type{border-top:1px solid var(--line)}
+  summary{cursor:pointer;font-weight:700;font-size:18px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 4px}
+  summary::-webkit-details-marker{display:none}
+  details{overflow:hidden}
+  summary{transition:color .2s}
+  summary:hover,details[open] summary{color:var(--cyan)}
+  summary::after{content:"+";flex:none;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:rgba(47,224,255,.08);color:var(--cyan);font-size:22px;line-height:1;transition:transform .4s cubic-bezier(.34,1.56,.64,1),background .25s}
+  details[open] summary::after,details.opening summary::after{transform:rotate(135deg);background:rgba(47,224,255,.18)}
+  details.closing summary::after{transform:none;background:rgba(47,224,255,.08)}
+  details.closing summary{color:var(--text)}
+  details p{color:var(--muted);margin:-6px 4px 20px;transition:opacity .35s ease,transform .35s ease}
+  details.closing p{opacity:0;transform:translateY(-6px)}
+  details.opening p{animation:qaIn .4s ease both}
+  @keyframes qaIn{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+
+  .about p{color:var(--muted);margin:0 0 14px}
+  .about h2{margin-bottom:22px}
+  .final{text-align:center;padding:72px 0 96px}
+  .final img{width:140px;height:auto;border-radius:50%;margin-bottom:22px}
+  .final h2{margin-bottom:26px}
+
+  footer{border-top:1px solid var(--line);padding:28px 0 36px;font-size:14px;color:var(--muted)}
+  .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 24px}
+  .foot nav{display:flex;flex-wrap:wrap;gap:12px 22px}
+  .foot a{color:var(--text);text-decoration:none}
+  .foot a:hover{color:var(--cyan)}
+
+  @media (max-width:760px){
+    .plans{grid-template-columns:1fr;max-width:440px}
+      .plan.hot{transform:none;order:-1}
+    .plan.free{order:1}
+    .plan .for{min-height:0}
+  }
+  @media (max-width:880px){
+    .hero{grid-template-columns:1fr;padding-top:12px;justify-items:center;text-align:center}
+    .lead{margin-left:auto;margin-right:auto}
+    .perks{justify-content:center}
+  }
+  @media (max-width:900px){
+    .why{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:520px){
+    .wrap{padding:0 16px}
+    .top .btn{display:none}
+    .hero .btn,.final .btn{font-size:15px;padding:13px 22px;gap:8px}
+    .hero .btn svg,.final .btn svg{width:18px;height:18px}
+    .device{width:min(340px,100%);height:650px}
+    .asks a{font-size:14px;padding:10px 15px}
+    body{font-size:15px}
+    h1{font-size:26px;margin-bottom:12px}
+    h2{font-size:21px}
+    .lead{font-size:16px;margin-bottom:18px}
+    .perks{margin-bottom:22px}
+    .perks li{font-size:13px;padding:6px 10px}
+    section{padding:40px 0}
+    .hero{padding-bottom:48px}
+    .final{padding:40px 0 56px}
+    #why h2{margin-bottom:20px!important}
+    .w{padding:18px 12px 16px}
+    .w-ic{width:44px;height:44px;font-size:22px;margin-bottom:6px}
+    .w b{font-size:15px}
+    .w span:last-child{font-size:13.5px}
+    .plan{padding:22px 18px}
+    .plan.hot{padding:26px 20px}
+    .plan h3{font-size:19px}
+    .price{font-size:34px}
+    .plan .for{font-size:14px;margin-bottom:12px}
+    .plan li{font-size:14.5px}
+    .plan ul{gap:9px;margin-bottom:20px}
+    summary{font-size:16px;padding:16px 2px}
+    footer{font-size:13px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="/"><img src="avatar.png?v=2" alt="Vibe GPT" width="256" height="256"><span><b>Vibe</b> <i>GPT</i></span></a>
+    <a class="btn sm" href="https://t.me/VibeGptAI">Открыть в Telegram</a>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <h1>Нейросеть GPT в&nbsp;Telegram</h1>
+        <p class="lead">Друг, который шарит во всём. Пиши или кидай голосовые — ответит, разберёт и нарисует.</p>
+        <ul class="perks">
+          <li><b>0 ₽</b> на старте</li>
+          <li>без регистрации</li>
+          <li>без подписок</li>
+          <li>голосовые</li>
+          <li>картинки</li>
+        </ul>
+        <a class="btn" href="https://t.me/VibeGptAI">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.6 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.2-8.3c.4-.4-.1-.6-.6-.2L6 13.6l-4.9-1.5c-1.1-.3-1.1-1.1.2-1.6L20.5 3c.9-.3 1.7.2 1.4 1.3z"/></svg>
+          Написать Vibe бесплатно
+        </a>
+      </div>
+
+      <div class="device" aria-label="Пример переписки с Vibe GPT в Telegram">
+        <div class="screen">
+          <div class="island"></div>
+          <div class="sbar">
+            <span id="clock">18:47</span>
+            <span class="ic" aria-hidden="true">
+              <svg width="18" height="12" viewBox="0 0 18 12" fill="#eef1ff"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg>
+              <svg width="16" height="12" viewBox="0 0 16 12" fill="#eef1ff"><path d="M8 2.2c2.3 0 4.4.9 6 2.4l1.3-1.4A10.5 10.5 0 0 0 8 .2 10.5 10.5 0 0 0 .7 3.2L2 4.6a8.6 8.6 0 0 1 6-2.4Zm0 3.7c1.3 0 2.5.5 3.4 1.3l1.3-1.4A7 7 0 0 0 8 3.9a7 7 0 0 0-4.7 1.9l1.3 1.4C5.5 6.4 6.7 5.9 8 5.9Zm0 3.6c.5 0 1 .2 1.4.6L8 11.6l-1.4-1.5c.4-.4.9-.6 1.4-.6Z"/></svg>
+              <svg width="27" height="13" viewBox="0 0 27 13"><rect x=".5" y=".5" width="23" height="12" rx="3.5" fill="none" stroke="#eef1ff" opacity=".5"/><rect x="2" y="2" width="16" height="9" rx="2" fill="#eef1ff"/><rect x="25" y="4" width="2" height="5" rx="1" fill="#eef1ff" opacity=".5"/></svg>
+            </span>
+          </div>
+          <div class="tg-head">
+            <span class="back">‹ Чаты</span>
+            <div class="who"><strong>Vibe GPT</strong><span class="status" id="status">в сети</span></div>
+            <img src="avatar.png?v=2" alt="" width="256" height="256">
+          </div>
+          <div class="msgs" id="msgs"></div>
+          <div class="input" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#9aa3d1" stroke-width="2" stroke-linecap="round"><path d="M21 12.5 12.8 20.7a5 5 0 0 1-7.1-7.1l8.5-8.5a3.3 3.3 0 0 1 4.7 4.7l-8.5 8.5a1.7 1.7 0 0 1-2.4-2.4l7.8-7.8"/></svg>
+            <span class="field" id="field">Сообщение</span>
+            <span class="mic" id="mic">
+              <svg class="v" width="18" height="18" viewBox="0 0 24 24" fill="#06102a"><path d="M12 15a3.5 3.5 0 0 0 3.5-3.5v-6a3.5 3.5 0 1 0-7 0v6A3.5 3.5 0 0 0 12 15Zm6-3.5a1 1 0 1 0-2 0 4 4 0 0 1-8 0 1 1 0 1 0-2 0 6 6 0 0 0 5 5.9V20H9a1 1 0 1 0 0 2h6a1 1 0 1 0 0-2h-2v-2.6a6 6 0 0 0 5-5.9Z"/></svg>
+              <svg class="s" width="18" height="18" viewBox="0 0 24 24" fill="#06102a"><path d="M3.4 20.4 21 12 3.4 3.6 3.4 10l12.6 2-12.6 2z"/></svg>
+            </span>
+          </div>
+          <div class="home"><i></i></div>
+        </div>
+      </div>
+    </div>
+
+    <section id="why">
+      <h2 style="margin-bottom:32px">Почему Vibe, а не очередной GPT</h2>
+      <div class="why">
+        <div class="w"><span class="w-ic">💳</span><b>Платишь один раз</b><span>Без подписок и автосписаний</span></div>
+        <div class="w"><span class="w-ic">📊</span><b>Без баллов и энергии</b><span>Просто шкала в процентах</span></div>
+        <div class="w"><span class="w-ic">✈️</span><b>Прямо в Telegram</b><span>Без сайтов и регистрации</span></div>
+        <div class="w"><span class="w-ic">🤝</span><b>Общается как друг</b><span>И помнит, что у тебя было</span></div>
+      </div>
+    </section>
+
+    <section id="plans">
+      <h2>Тарифы GPT-бота</h2>
+      <p class="sub">Общайся бесплатно. Хочешь без ожидания, с файлами, памятью и картинками — бери Pro.</p>
+      <div class="plans">
+        <div class="plan free">
+          <h3>Free</h3>
+          <p class="for">Познакомиться и решать мелкие задачи</p>
+          <div class="price">0 ₽</div>
+          <p class="once">навсегда</p>
+          <ul>
+            <li>Чат и голосовые</li>
+            <li>Лимит обновляется <b>каждые 12 часов</b></li>
+            <li><b>1 картинка</b> на пробу</li>
+            <li class="no">Анализ файлов и документов</li>
+            <li class="no">Память и напоминания</li>
+          </ul>
+          <a class="btn ghost" href="https://t.me/VibeGptAI">Начать бесплатно</a>
+        </div>
+
+        <div class="plan hot">
+          <span class="badge">Всё включено</span>
+          <h3>Pro</h3>
+          <p class="for">Учёба, работа, творчество — без ожидания</p>
+          <div class="price">699 ₽<small>/ 30 дней</small></div>
+          <p class="once"><span class="day">≈ 23 ₽ в день</span> разовая оплата</p>
+          <ul>
+            <li>Лимит <b>×10</b>, обновляется <b>каждые 5 часов</b></li>
+            <li>Анализ файлов и документов</li>
+            <li>Помнит тебя и напоминает о делах</li>
+            <li><b>30 картинок</b></li>
+          </ul>
+          <a class="btn" href="https://t.me/VibeGptAI?start=pro">Взять Pro</a>
+        </div>
+      </div>
+
+      <div class="nosub">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2fe0ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.4 8.4 8 9 4.6-.6 8-4 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+        <span><b>Без подписок и автосписаний.</b> Оплата по СБП или картой один раз. Срок закончится — Vibe просто напомнит, а продлевать или нет, решаешь ты.</span>
+      </div>
+    </section>
+
+    <section>
+      <div class="col">
+        <h2>Спроси что угодно</h2>
+        <p class="sub">Жми на любой и пиши это Vibe.</p>
+        <div class="asks">
+          <a href="https://t.me/VibeGptAI">объясни производные, завтра контрольная 😭</a>
+          <a href="https://t.me/VibeGptAI">помоги с сочинением по «Мёртвым душам»</a>
+          <a href="https://t.me/VibeGptAI">нарисуй кота-рыцаря ⚔️</a>
+          <a href="https://t.me/VibeGptAI">помоги с резюме</a>
+          <a href="https://t.me/VibeGptAI">почему падает мой код?</a>
+          <a href="https://t.me/VibeGptAI">как помириться с другом?</a>
+          <a href="https://t.me/VibeGptAI">придумай пост для канала</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about">
+      <div class="col">
+        <h2>Бесплатный чат GPT на русском прямо в Телеграм</h2>
+        <p>Vibe GPT — это нейросеть GPT в Telegram-боте. Не нужно искать сайт, регистрироваться и разбираться в настройках: открываешь чат и пишешь, как другу. Нейросеть ответит на русском, поможет с учёбой и работой, напишет текст, разберёт код и нарисует картинку.</p>
+        <p>Общаться с GPT можно бесплатно. Если нужно больше, Pro открывает лимит в 10 раз больше, анализ файлов и документов, память и 30 картинок — разовой оплатой, без подписки.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="col">
+        <h2>Вопросы о Vibe GPT</h2>
+        <details><summary>Vibe GPT бесплатный?</summary><p>Да, общаться с нейросетью можно бесплатно прямо в Telegram. Pro открывает анализ файлов и документов, память, картинки и лимит в 10 раз больше.</p></details>
+        <details><summary>Это подписка? Деньги спишутся сами?</summary><p>Нет. Оплата разовая на 30 дней, карта не привязывается и ничего не списывается. Когда срок закончится, Vibe просто напомнит.</p></details>
+        <details><summary>Как работает лимит?</summary><p>Никаких «10 сообщений в день». Ты видишь шкалу в процентах. На Free она обновляется каждые 12 часов, в Pro — каждые 5 часов, и сам лимит в 10 раз больше.</p></details>
+        <details><summary>Работает ли GPT в России?</summary><p>Да. Для нейросети не нужны ни VPN, ни зарубежная карта: Vibe GPT работает прямо в Телеграм, оплата по СБП или российской картой.</p></details>
+        <details><summary>Можно отправлять голосовые?</summary><p>Да. Запиши голосовое, как другу, Vibe расшифрует его и ответит.</p></details>
+        <details><summary>Vibe понимает русский?</summary><p>Да, нейросеть отвечает на русском и на языке, на котором ты пишешь.</p></details>
+      </div>
+    </section>
+
+    <section class="final">
+      <img src="avatar.png?v=2" alt="Vibe GPT — чат GPT в Телеграм" width="256" height="256" loading="lazy">
+      <h2>Го общаться</h2>
+      <a class="btn" href="https://t.me/VibeGptAI">Открыть @VibeGptAI</a>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap foot">
+    <div>© 2026 Vibe GPT · toptech</div>
+    <nav aria-label="Документы и поддержка">
+      <a href="/terms/">Пользовательское соглашение</a>
+      <a href="/privacy/">Политика конфиденциальности</a>
+      <a href="https://t.me/NeiroBananchik_Support">Поддержка</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const box = $('msgs'), status = $('status'), field = $('field'), mic = $('mic'), clock = $('clock');
+  const hm = () => { const d = new Date(); return d.getHours() + ':' + String(d.getMinutes()).padStart(2,'0'); };
+  const tick = () => clock.textContent = hm(); tick(); setInterval(tick, 30000);
+  const wait = ms => new Promise(r => setTimeout(r, ms));
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const el = (cls, html) => { const d = document.createElement('div'); d.className = cls; d.innerHTML = html; box.appendChild(d); return d; };
+  const esc = s => s.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  const msg = (who, text) => el('m ' + who, esc(text) + `<span class="time">${hm()}</span>`);
+  const voiceMsg = () => {
+    const bars = [6,10,14,9,18,12,20,8,15,22,11,17,7,13,19,10,16,6,12,9,14,18,8,11,6,4];
+    const wave = bars.map((h,i) => `<span class="${i>17?'dim':''}" style="height:${h}px"></span>`).join('');
+    return el('m me voice', `<div class="vrow">
+      <span class="play"><svg viewBox="0 0 24 24" fill="#06102a"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+      <div><div class="wave">${wave}</div><div class="vmeta">0:07</div></div>
+      <span class="tr"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#eef1ff" stroke-width="3" stroke-linecap="round"><path d="m6 15 6-6 6 6"/></svg></span>
+    </div><div class="vtext">бро, завтра собес, а я ваще не знаю что говорить 😭<span class="time">${hm()}</span></div>`);
+  };
+  const picMsg = () => el('m bot pic', `<img src="knight-cat.webp" alt="Котёнок-рыцарь с мечом, сгенерированный Vibe GPT" width="480" height="600"><div class="cap">держи, сэр Мурчелот готов к бою ⚔️😎<span class="time">${hm()}</span></div>`);
+
+  // юзер печатает в поле ввода
+  const type = async text => {
+    field.classList.add('on'); mic.classList.add('send');
+    for (let i = 1; i <= text.length; i++) {
+      field.innerHTML = esc(text.slice(0, i)) + '<span class="caret"></span>';
+      await wait(45 + Math.random() * 45);
+    }
+    await wait(350);
+    field.textContent = 'Сообщение'; field.classList.remove('on'); mic.classList.remove('send');
+    msg('me', text);
+  };
+  // юзер записывает голосовое
+  const record = async () => {
+    mic.classList.add('rec-on');
+    for (let s = 0; s <= 7; s++) { field.innerHTML = `<span class="rec"><i></i>0:0${s}</span>`; await wait(260); }
+    mic.classList.remove('rec-on'); field.textContent = 'Сообщение';
+    voiceMsg();
+  };
+  // бот отвечает
+  const reply = async (text, ms = 1500) => {
+    status.textContent = 'печатает…';
+    const t = el('typing', '<i></i><i></i><i></i>');
+    await wait(ms); t.remove(); status.textContent = 'в сети';
+    msg('bot', text);
+  };
+  const draw = async () => {
+    status.textContent = 'рисует…';
+    const g = el('m bot pic', '<div class="gen">рисую…</div>');
+    await wait(2600); g.remove(); status.textContent = 'в сети';
+    picMsg();
+  };
+
+  const scene = async () => {
+    await record();                                                       await wait(700);
+    await reply('спокуха, ща подготовим 🤝 на какую должность идёшь?');    await wait(800);
+    await type('бариста в кофейню');                                      await wait(500);
+    await reply('изи 🔥 вот 3 вопроса, которые точно спросят, и как ответить, чтобы тебя взяли:', 1700);
+    await wait(1800);
+    await type('кстати сгенерируй кота с мечом');                          await wait(500);
+    await draw();
+  };
+
+  if (reduced) {
+    voiceMsg(); msg('bot','спокуха, ща подготовим 🤝 на какую должность идёшь?');
+    msg('me','кстати сгенерируй кота с мечом'); picMsg(); return;
+  }
+  (async () => { await wait(600); await scene(); })();
+})();
+</script>
+<script>
+// плавный аккордеон: анимируем высоту <details>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const EASE = 'cubic-bezier(.22,1,.36,1)';
+  document.querySelectorAll('details').forEach(d => {
+    const s = d.querySelector('summary');
+    let anim = null;
+    const run = (from, to, open) => {
+      anim?.cancel();
+      d.classList.toggle('opening', open);
+      d.classList.toggle('closing', !open);
+      anim = d.animate({ height: [from + 'px', to + 'px'] }, { duration: open ? 420 : 320, easing: EASE });
+      anim.onfinish = () => {
+        anim = null;
+        d.classList.remove('opening', 'closing');
+        if (!open) d.open = false;
+      };
+    };
+    s.addEventListener('click', e => {
+      if (reduce) return;
+      e.preventDefault();
+      const start = d.offsetHeight;          // текущая высота (в т.ч. посреди анимации)
+      const opening = !d.open || d.classList.contains('closing');
+      anim?.cancel(); anim = null;
+      if (opening) {
+        d.open = true;
+        run(start, d.offsetHeight, true);    // естественная высота открытого
+      } else {
+        const border = d.offsetHeight - d.clientHeight;
+        run(start, s.offsetHeight + border, false);
+      }
+    });
+  });
+})();
+</script>
+<!-- ===== Яндекс Метрика + цели + метки для бота =====
+     ЗАМЕНИ: впиши номер счётчика в METRIKA_ID (пока 0 — Метрика не грузится).
+     Цели в Метрике создай типа «JavaScript-событие» с идентификаторами:
+       open_bot   — клик по любой кнопке в бота (главная цель)
+       click_pro  — клик «Взять Pro»
+       view_plans — долистал до тарифов
+       faq_open   — открыл вопрос в FAQ
+     Каждая ссылка в бота получает ?start=<метка>: s_hero, s_header, s_example, s_free, s_final, pro_plans
+     (+ _<utm_campaign>, если пришёл с рекламы). Бот сохраняет метку → видно, откуда пришли платящие. -->
+<script>
+(() => {
+  const METRIKA_ID = 0;
+  if (METRIKA_ID) {
+    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();
+    for (var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+    k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+    (window,document,'script','https://mc.yandex.ru/metrika/tag.js','ym');
+    ym(METRIKA_ID,'init',{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});
+  }
+  const goal = (name, params) => { if (METRIKA_ID && typeof ym === 'function') ym(METRIKA_ID, 'reachGoal', name, params); };
+
+  // метка кампании из рекламы (utm_campaign / yclid) — Telegram разрешает в start только A-Z a-z 0-9 _ - и до 64 символов
+  const q = new URLSearchParams(location.search);
+  const camp = (q.get('utm_campaign') || (q.get('yclid') ? 'direct' : '')).replace(/[^A-Za-z0-9_-]/g, '').slice(0, 30);
+
+  const placeOf = a =>
+    a.closest('.top') ? 'header' : a.closest('.hero') ? 'hero' : a.closest('.asks') ? 'example' :
+    a.closest('.plan.hot') ? 'plans' : a.closest('.plan.free') ? 'free' : a.closest('.final') ? 'final' : 'other';
+
+  document.querySelectorAll('a[href*="t.me/VibeGptAI"]').forEach(a => {
+    const place = placeOf(a);
+    const pro = place === 'plans';
+    a.dataset.place = place;
+    const start = ((pro ? 'pro_' : 's_') + place + (camp ? '_' + camp : '')).slice(0, 64);
+    a.href = 'https://t.me/VibeGptAI?start=' + start;
+  });
+
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[data-place]');
+    if (!a) return;
+    goal('open_bot', { place: a.dataset.place });
+    if (a.dataset.place === 'plans') goal('click_pro');
+  });
+
+  const plans = document.getElementById('plans');
+  if (plans && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => { if (es.some(x => x.isIntersecting)) { goal('view_plans'); io.disconnect(); } }, { threshold: .4 });
+    io.observe(plans);
+  }
+  document.querySelectorAll('details').forEach(d => d.addEventListener('toggle', () => { if (d.open) goal('faq_open', { q: d.querySelector('summary').textContent }); }));
+})();
+</script>
+</body>
+</html>
