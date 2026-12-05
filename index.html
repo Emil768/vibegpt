@@ -632,23 +632,26 @@
 })();
 </script>
 <!-- ===== Яндекс Метрика + цели + метки для бота =====
-     ЗАМЕНИ: впиши номер счётчика в METRIKA_ID (пока 0 — Метрика не грузится).
      Цели в Метрике создай типа «JavaScript-событие» с идентификаторами:
        open_bot   — клик по любой кнопке в бота (главная цель)
        click_pro  — клик «Взять Pro»
+       click_max  — клик по кнопке Max
        view_plans — долистал до тарифов
        faq_open   — открыл вопрос в FAQ
-     Каждая ссылка в бота получает ?start=<метка>: s_hero, s_header, s_example, s_free, s_final, pro_plans
+     Каждая ссылка в бота получает ?start=<метка>: s_hero, s_header, s_example, s_free, s_final, s_max, pro_plans
      (+ _<utm_campaign>, если пришёл с рекламы). Бот сохраняет метку → видно, откуда пришли платящие. -->
 <script>
 (() => {
-  const METRIKA_ID = 0;
+  const METRIKA_ID = 114898361;
   if (METRIKA_ID) {
     (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();
     for (var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
     k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
-    (window,document,'script','https://mc.yandex.ru/metrika/tag.js','ym');
-    ym(METRIKA_ID,'init',{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});
+    (window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=' + METRIKA_ID,'ym');
+    ym(METRIKA_ID,'init',{
+      ssr:true,webvisor:true,clickmap:true,ecommerce:'dataLayer',
+      referrer:document.referrer,url:location.href,accurateTrackBounce:true,trackLinks:true
+    });
   }
   const goal = (name, params) => { if (METRIKA_ID && typeof ym === 'function') ym(METRIKA_ID, 'reachGoal', name, params); };
 
@@ -674,6 +677,7 @@
     if (!a) return;
     goal('open_bot', { place: a.dataset.place });
     if (a.dataset.place === 'plans') goal('click_pro');
+    if (a.dataset.place === 'max') goal('click_max');
   });
 
   const plans = document.getElementById('plans');
@@ -684,5 +688,6 @@
   document.querySelectorAll('details').forEach(d => d.addEventListener('toggle', () => { if (d.open) goal('faq_open', { q: d.querySelector('summary').textContent }); }));
 })();
 </script>
+<noscript><div><img src="https://mc.yandex.ru/watch/114898361" style="position:absolute; left:-9999px;" alt=""></div></noscript>
 </body>
 </html>
